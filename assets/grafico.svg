@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#5a3d24"/>
+<rect y="0" width="820" height="3" fill="#4a3018"/>
+<rect y="46" width="820" height="3" fill="#4a3018"/>
+<rect y="92" width="820" height="3" fill="#4a3018"/>
+<rect y="138" width="820" height="3" fill="#4a3018"/>
+<rect y="184" width="820" height="3" fill="#4a3018"/>
+<rect y="230" width="820" height="3" fill="#4a3018"/>
+<rect y="276" width="820" height="3" fill="#4a3018"/>
+<rect y="322" width="820" height="3" fill="#4a3018"/>
+<rect y="368" width="820" height="3" fill="#4a3018"/>
+<rect y="414" width="820" height="3" fill="#4a3018"/>
+<rect x="230" y="18" width="360" height="44" rx="6" fill="#c9a227"/>
+<text x="410" y="47" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-weight="bold" fill="#3a2a10">ARA 485 · ArrumaDownloads</text>
+<text x="410" y="86" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#f3e2c2">escaninhos da demo — arquivos a mover por categoria (dry-run)</text>
+<rect x="40" y="110" width="176" height="112" fill="#2e1d0e"/>
+<rect x="40" y="110" width="176" height="112" fill="none" stroke="#8a6136" stroke-width="7"/>
+<rect x="58" y="154" width="92" height="48" fill="#f6ead2" stroke="#c9b489"/>
+<path d="M58 154 L104 180 L150 154" fill="none" stroke="#c9b489"/>
+<rect x="72" y="147" width="92" height="48" fill="#f6ead2" stroke="#c9b489"/>
+<path d="M72 147 L118 173 L164 147" fill="none" stroke="#c9b489"/>
+<rect x="86" y="140" width="92" height="48" fill="#f6ead2" stroke="#c9b489"/>
+<path d="M86 140 L132 166 L178 140" fill="none" stroke="#c9b489"/>
+<rect x="69" y="118" width="118" height="26" fill="#fbf3dd" transform="rotate(-2 128 131)"/>
+<text x="128" y="137" text-anchor="middle" font-family="'Segoe Script','Bradley Hand',cursive" font-size="16" fill="#4a3018">Documentos · 3</text>
+<rect x="232" y="110" width="176" height="112" fill="#2e1d0e"/>
+<rect x="232" y="110" width="176" height="112" fill="none" stroke="#8a6136" stroke-width="7"/>
+<rect x="250" y="154" width="92" height="48" fill="#f6ead2" stroke="#c9b489"/>
+<path d="M250 154 L296 180 L342 154" fill="none" stroke="#c9b489"/>
+<rect x="264" y="147" width="92" height="48" fill="#f6ead2" stroke="#c9b489"/>
+<path d="M264 147 L310 173 L356 147" fill="none" stroke="#c9b489"/>
+<rect x="261" y="118" width="118" height="26" fill="#fbf3dd" transform="rotate(-2 320 131)"/>
+<text x="320" y="137" text-anchor="middle" font-family="'Segoe Script','Bradley Hand',cursive" font-size="16" fill="#4a3018">Imagens · 2</text>
+<rect x="424" y="110" width="176" height="112" fill="#2e1d0e"/>
+<rect x="424" y="110" width="176" height="112" fill="none" stroke="#8a6136" stroke-width="7"/>
+<rect x="442" y="154" width="92" height="48" fill="#f6ead2" stroke="#c9b489"/>
+<path d="M442 154 L488 180 L534 154" fill="none" stroke="#c9b489"/>
+<rect x="453" y="118" width="118" height="26" fill="#fbf3dd" transform="rotate(-2 512 131)"/>
+<text x="512" y="137" text-anchor="middle" font-family="'Segoe Script','Bradley Hand',cursive" font-size="16" fill="#4a3018">Vídeo · 1</text>
+<rect x="616" y="110" width="176" height="112" fill="#2e1d0e"/>
+<rect x="616" y="110" width="176" height="112" fill="none" stroke="#8a6136" stroke-width="7"/>
+<rect x="634" y="154" width="92" height="48" fill="#f6ead2" stroke="#c9b489"/>
+<path d="M634 154 L680 180 L726 154" fill="none" stroke="#c9b489"/>
+<rect x="645" y="118" width="118" height="26" fill="#fbf3dd" transform="rotate(-2 704 131)"/>
+<text x="704" y="137" text-anchor="middle" font-family="'Segoe Script','Bradley Hand',cursive" font-size="16" fill="#4a3018">Áudio · 1</text>
+<rect x="40" y="242" width="176" height="112" fill="#2e1d0e"/>
+<rect x="40" y="242" width="176" height="112" fill="none" stroke="#8a6136" stroke-width="7"/>
+<rect x="58" y="286" width="92" height="48" fill="#f6ead2" stroke="#c9b489"/>
+<path d="M58 286 L104 312 L150 286" fill="none" stroke="#c9b489"/>
+<rect x="72" y="279" width="92" height="48" fill="#f6ead2" stroke="#c9b489"/>
+<path d="M72 279 L118 305 L164 279" fill="none" stroke="#c9b489"/>
+<rect x="69" y="250" width="118" height="26" fill="#fbf3dd" transform="rotate(-2 128 263)"/>
+<text x="128" y="269" text-anchor="middle" font-family="'Segoe Script','Bradley Hand',cursive" font-size="16" fill="#4a3018">Pacotes · 2</text>
+<rect x="232" y="242" width="176" height="112" fill="#2e1d0e"/>
+<rect x="232" y="242" width="176" height="112" fill="none" stroke="#8a6136" stroke-width="7"/>
+<rect x="250" y="286" width="92" height="48" fill="#f6ead2" stroke="#c9b489"/>
+<path d="M250 286 L296 312 L342 286" fill="none" stroke="#c9b489"/>
+<rect x="261" y="250" width="118" height="26" fill="#fbf3dd" transform="rotate(-2 320 263)"/>
+<text x="320" y="269" text-anchor="middle" font-family="'Segoe Script','Bradley Hand',cursive" font-size="16" fill="#4a3018">Programas · 1</text>
+<rect x="424" y="242" width="176" height="112" fill="#2e1d0e"/>
+<rect x="424" y="242" width="176" height="112" fill="none" stroke="#8a6136" stroke-width="7"/>
+<rect x="442" y="286" width="92" height="48" fill="#f6ead2" stroke="#c9b489"/>
+<path d="M442 286 L488 312 L534 286" fill="none" stroke="#c9b489"/>
+<rect x="453" y="250" width="118" height="26" fill="#fbf3dd" transform="rotate(-2 512 263)"/>
+<text x="512" y="269" text-anchor="middle" font-family="'Segoe Script','Bradley Hand',cursive" font-size="16" fill="#4a3018">Código · 1</text>
+<rect x="616" y="242" width="176" height="112" fill="#2e1d0e"/>
+<rect x="616" y="242" width="176" height="112" fill="none" stroke="#8a6136" stroke-width="7"/>
+<rect x="634" y="286" width="92" height="48" fill="#f6ead2" stroke="#c9b489"/>
+<path d="M634 286 L680 312 L726 286" fill="none" stroke="#c9b489"/>
+<rect x="645" y="250" width="118" height="26" fill="#fbf3dd" transform="rotate(-2 704 263)"/>
+<text x="704" y="269" text-anchor="middle" font-family="'Segoe Script','Bradley Hand',cursive" font-size="16" fill="#4a3018">Outros · 1</text>
+<text x="40" y="408" font-family="Georgia,serif" font-size="15" fill="#f3e2c2">14 soltos · 12 a mover (3,52 GB) · 1 manter · 1 ignorar · 1 colisão renomeada</text>
+<g transform="rotate(-8 690 405)"><rect x="590" y="382" width="200" height="42" fill="none" stroke="#b3392e" stroke-width="3"/><text x="690" y="410" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#b3392e">TRIADO · DRY-RUN</text></g>
+<text x="40" y="438" font-family="Georgia,serif" font-size="12" fill="#d8bd8f">nada foi movido: o plano é reversível e aplicar exige confirmação explícita</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="24" fill="#5a3d24"/>
+  <rect x="18" y="18" width="204" height="150" fill="#2e1d0e" stroke="#8a6136" stroke-width="8"/>
+  <line x1="120" y1="18" x2="120" y2="168" stroke="#8a6136" stroke-width="8"/>
+  <line x1="18" y1="93" x2="222" y2="93" stroke="#8a6136" stroke-width="8"/>
+  <g fill="#f6ead2" stroke="#c9b489">
+    <rect x="36" y="52" width="66" height="34"/>
+    <rect x="138" y="52" width="66" height="34"/>
+    <rect x="36" y="122" width="66" height="34"/>
+    <rect x="138" y="122" width="66" height="34"/>
+  </g>
+  <g fill="none" stroke="#c9b489" stroke-width="2">
+    <path d="M36 52 L69 74 L102 52"/><path d="M138 52 L171 74 L204 52"/>
+    <path d="M36 122 L69 144 L102 122"/><path d="M138 122 L171 144 L204 122"/>
+  </g>
+  <rect x="42" y="30" width="54" height="16" fill="#fbf3dd" transform="rotate(-3 69 38)"/>
+  <rect x="144" y="100" width="54" height="16" fill="#fbf3dd" transform="rotate(2 171 108)"/>
+  <g transform="rotate(-8 120 202)">
+    <rect x="52" y="186" width="136" height="32" fill="none" stroke="#e0655a" stroke-width="3"/>
+    <text x="120" y="209" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#e0655a">485 · TRIADO</text>
+  </g>
+</svg>
